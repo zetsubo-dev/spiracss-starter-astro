@@ -23,7 +23,6 @@ export default defineConfig({
     css: {
       preprocessorOptions: {
         scss: {
-          additionalData: `@use "@styles/partials/global" as *;`,
           loadPaths: [path.resolve(__dirname, './src')]
         }
       }
